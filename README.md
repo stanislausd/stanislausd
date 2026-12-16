@@ -4,7 +4,7 @@
 </a>
 </p>
 
-## <img src="me.png" width="32" height="32" align="absmiddle" alt=""> About Me
+## <img src="logome.png" width="32" height="32" align="absmiddle" alt=""> About Me
 
 <img align="right" src="dio.png" width="28%" alt="Ilustrasi Dio memakai blazer UTDI">
 
