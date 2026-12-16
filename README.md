@@ -1,7 +1,7 @@
 <p>
   <a href="https://github.com/stanislausd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=2000&color=36BCF7&center=false&vCenter=true&width=400&height=60&lines=Information+Systems+%7C+Developer" alt="Information Systems | Developer" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=2000&color=36BCF7&center=false&vCenter=true&width=440&height=60&lines=I%27m+Stanislaus+Angelo+Didio+Rahmat;Information+Systems+%7C+Developer" alt="Stanislaus Angelo Didio Rahmat - Information Systems | Developer" />
+</a>
 </p>
 
 ## <img src="me.png" width="32" height="32" align="absmiddle" alt=""> About Me
