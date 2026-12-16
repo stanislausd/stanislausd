@@ -4,13 +4,23 @@
   </a>
 </p>
 
-## <img src="me.png" width="32" height="32" align="middle" alt=""> About Me
+## <img src="me.png" width="32" height="32" align="absmiddle" alt=""> About Me
 
-<img align="right" src="dio.png" width="140" height="224" alt="Ilustrasi Dio memakai blazer UTDI">
+<img align="right" src="dio.png" width="28%" alt="Ilustrasi Dio memakai blazer UTDI">
 
-Bonjour, perkenalkan saya Stanislaus Angelo Didio Rahmat, biasa dipanggil Dio. Saya mahasiswa Sistem Informasi di Universitas Teknologi Digital Indonesia (UTDI). Minat saya ada di pengembangan perangkat lunak, perancangan *database*, dan pembuatan aset game.
+Bonjour, perkenalkan saya Stanislaus Angelo Didio Rahmat, biasa dipanggil Dio. Saya mahasiswa Sistem Informasi yang senang membangun perangkat lunak, merancang *database*, dan membuat aset game.
 
-Saat ini saya memperdalam Python, Java, Frontend, dan SQL. Kalau sedang tidak di depan laptop, saya aktif workout dan latihan bela diri seperti Taekwondo dan Boxing.
+- 🎓 Kuliah di **Universitas Teknologi Digital Indonesia (UTDI)**.
+- 🌱 Sedang memperdalam **Python, Java, Frontend, dan SQL**.
+- 🥊 Di luar layar komputer, saya aktif workout dan latihan bela diri seperti Taekwondo dan Boxing.
+- 🎮 Main Mobile Legends, pernah mencapai Mythic Immortal dan menang beberapa turnamen lokal.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Frontend" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+</p>
 
 <p>
   <a href="mailto:diorahmat0210@gmail.com">
