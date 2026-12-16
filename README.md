@@ -19,7 +19,6 @@ Bonjour, perkenalkan saya Stanislaus Angelo Didio Rahmat, biasa dipanggil Dio. S
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Frontend" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
 </p>
 
 <p>
